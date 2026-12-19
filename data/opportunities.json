@@ -1,55 +1,15 @@
 {
-  "generated_at": "2026-12-18T14:46:00+08:00",
+  "generated_at": "2026-12-19T14:29:26+08:00",
   "positioning": "中文副业机会私人看板，优先寻找 3-7 天可低成本验证的小机会。",
   "review_mode": "ai_optional_heuristic_fallback",
   "opportunities": [
     {
-      "id": "rss-https-www-woshipm-com-ai-6512354-html",
-      "title": "新手不用接单，这 4 个平台也直接给钱",
+      "id": "rss-https-www-woshipm-com-it-6513060-html",
+      "title": "字节跳动，十年后再押视频",
       "track": "AI 工具/服务",
       "platform": "人人都是产品经理",
-      "source_url": "https://www.woshipm.com/ai/6512354.html",
-      "summary": "不用找客户、不用报价催尾款：稿定设计、图虫创意、网易云音乐、百度文库都给出了平台内置的分成规则，上传作品过审后按下载或使用结算。作者逐条标出能算清单次收益的与算不清的，也列了提现门槛和踩过的坑——四个里哪个最适合纯新手？ 不用找客户、不用开口报价、不用催尾款——东西做出来，传上去，过审，别人下载，平台按事先写好的规则分钱。这种活我 12 月 14 日写过 4 种：表情包、PPT 模板、剪映模板、红包封面。 那篇发出去之后，后台和评论区问得最多的一句是：还有别的吗。 有。这篇是第二批：稿定设计、图虫创意、网易云音乐、",
-      "evidence": [
-        "人人都是产品经理 出现相关公开信号",
-        "标题或摘要命中需求、付费、低成本验证或平台趋势关键词",
-        "搜索词指向社媒/社区讨论，需要人工二次抽样确认",
-        "文本中出现付费、报价、成交或接单线索"
-      ],
-      "evidence_types": [
-        "demand",
-        "paid",
-        "low_cost",
-        "social",
-        "market"
-      ],
-      "paid_signal": "待验证：查看评论、交易页、服务帖或同类报价，确认是否有真实付费",
-      "risk_note": "自动采集线索只代表早期信号，需防止把资讯热度误判为可做机会",
-      "first_test": "用关键词在小红书/闲鱼/知乎做二次验证，找 3 个真实需求或报价样本",
-      "asset": "关键词清单、案例库、验证记录、交付模板",
-      "source_tier": "vertical",
-      "source_type": "rss",
-      "review_note": "规则复核：证据链基本成立，可进入看板。",
-      "date": "2026-12-18",
-      "updated_at": "2026-12-18T14:45:54+08:00",
-      "scores": {
-        "total": 7.75,
-        "demand": 10,
-        "paid": 10,
-        "low_cost": 9,
-        "asset": 5,
-        "crowding": 2,
-        "risk": 0
-      },
-      "verdict": "可试"
-    },
-    {
-      "id": "rss-https-www-woshipm-com-it-6512361-html",
-      "title": "花5999买的豆包AI手机，上市三个月“代操作”就下线了：手机AI到底撞上了哪堵墙？",
-      "track": "AI 工具/服务",
-      "platform": "人人都是产品经理",
-      "source_url": "https://www.woshipm.com/it/6512361.html",
-      "summary": "12月14日晚，豆包手机助手正式下线系统级智能体服务，那款5999元起的努比亚NaviX Ultra上市仅约三个月，“AI替你操作手机”的核心卖点就停了。一边是电脑端Agent扎堆发布，一边是手机端急刹车，手机AI到底撞上了什么？ 12 月 14 日那天，AI 圈上演了一幕特别魔幻的冰火两重天。 大洋彼岸和国内桌面端，OpenAI、谷歌、DeepSeek 像是商量好了一样，选在同一天齐推“AI 接管电脑”。前天我刚在自己 Mac 上实测完三家，发完文章没多久，手机这边直接传来了截然相反的消息。 就在 12 月 14",
+      "source_url": "https://www.woshipm.com/it/6513060.html",
+      "summary": "12月16日字节发布Seedance 2.6，CEO梁汝波回应“视频生成挤占大模型算力”的质疑：Seedance生成视频不需要HBM，字节把五年前为搜索和推荐设计、如今已淘汰的一批芯片重新集成互联用于视频生成。十年后再押视频，这张牌怎么打？ 12 月 16 日，字节发布新一代视频生成模型 Seedance 2.6。在当天的发布会上，字节跳动 CEO 梁汝波专门回应了外界关于视频生成挤占大模型训练算力的质疑。 据梁汝波介绍，由于 Seedance 生成视频并不需要高带宽内存（HBM），字节将五年前为搜索、推荐业务设计",
       "evidence": [
         "人人都是产品经理 出现相关公开信号",
         "标题或摘要命中需求、付费、低成本验证或平台趋势关键词",
@@ -60,83 +20,6 @@
         "paid",
         "low_cost",
         "social",
-        "market"
-      ],
-      "paid_signal": "待验证：查看评论、交易页、服务帖或同类报价，确认是否有真实付费",
-      "risk_note": "自动采集线索只代表早期信号，需防止把资讯热度误判为可做机会",
-      "first_test": "用关键词在小红书/闲鱼/知乎做二次验证，找 3 个真实需求或报价样本",
-      "asset": "关键词清单、案例库、验证记录、交付模板",
-      "source_tier": "vertical",
-      "source_type": "rss",
-      "review_note": "规则复核：证据链基本成立，可进入看板。",
-      "date": "2026-12-18",
-      "updated_at": "2026-12-18T14:45:54+08:00",
-      "scores": {
-        "total": 7.0,
-        "demand": 10,
-        "paid": 10,
-        "low_cost": 7,
-        "asset": 3,
-        "crowding": 2,
-        "risk": 0
-      },
-      "verdict": "可试"
-    },
-    {
-      "id": "rss-https-www-woshipm-com-ai-6512341-html",
-      "title": "当 AI 把资本和劳动变成同一种东西，未来会怎样？",
-      "track": "AI 工具/服务",
-      "platform": "人人都是产品经理",
-      "source_url": "https://www.woshipm.com/ai/6512341.html",
-      "summary": "硅谷投资人Elad Gil写了篇《AI 正在把资本和劳动变成同一种东西》，评论区先被“这段经济学回顾是我让Claude写的”炸锅。文章用Lovable人均270万美元ARR、Klarna的700人客服实验，讨论资本买脑力会撞上哪些墙。 前几天，硅谷个人投资人 Elad Gil 在 X 上发了一篇短文，标题很直白，叫《AI 正在把资本和劳动变成同一种东西》，很快跑出四十多万阅读。但评论区最先炸锅的，并不是他的经济学判断，而是他在正文中间顺手写的一句大实话：下面这段经济学回顾，是我让 Claude 写的。 马上有人在底",
-      "evidence": [
-        "人人都是产品经理 出现相关公开信号",
-        "标题或摘要命中需求、付费、低成本验证或平台趋势关键词",
-        "搜索词指向社媒/社区讨论，需要人工二次抽样确认",
-        "文本中出现付费、报价、成交或接单线索"
-      ],
-      "evidence_types": [
-        "demand",
-        "paid",
-        "low_cost",
-        "social",
-        "market"
-      ],
-      "paid_signal": "待验证：查看评论、交易页、服务帖或同类报价，确认是否有真实付费",
-      "risk_note": "自动采集线索只代表早期信号，需防止把资讯热度误判为可做机会",
-      "first_test": "用关键词在小红书/闲鱼/知乎做二次验证，找 3 个真实需求或报价样本",
-      "asset": "关键词清单、案例库、验证记录、交付模板",
-      "source_tier": "vertical",
-      "source_type": "rss",
-      "review_note": "规则复核：证据链基本成立，可进入看板。",
-      "date": "2026-12-18",
-      "updated_at": "2026-12-18T14:45:54+08:00",
-      "scores": {
-        "total": 7.0,
-        "demand": 10,
-        "paid": 10,
-        "low_cost": 7,
-        "asset": 3,
-        "crowding": 2,
-        "risk": 0
-      },
-      "verdict": "可试"
-    },
-    {
-      "id": "rss-https-www-woshipm-com-it-6512558-html",
-      "title": "美团闪购all in商品赛道，藏着百货行业翻身的新机遇？56条干货讲透",
-      "track": "电商/平台",
-      "platform": "人人都是产品经理",
-      "source_url": "https://www.woshipm.com/it/6512558.html",
-      "summary": "美团闪购提出“下一站，商品”，即时零售正从店仓配时代迈入商品时代。本文基于与仓店选品负责人、厂家、供应链及平台业务负责人的深度交流，梳理出56条近万字思考，涵盖渠道本质、人货场逻辑与选品方法论，为从业者提供一线参照。 9 月 22 日，美团闪购在&#8221;商品 NEXT&#8221;产业大会上提出&#8221;下一站，商品&#8221;——行业正从&#8221;店仓配时代&#8221;迈入&#8221;商品时代&#8221;，增长不再来自开更多店、铺更多仓，而来自上更多好商品，并宣布三年投入 300 亿元共建&",
-      "evidence": [
-        "人人都是产品经理 出现相关公开信号",
-        "标题或摘要命中需求、付费、低成本验证或平台趋势关键词",
-        "文本中出现付费、报价、成交或接单线索"
-      ],
-      "evidence_types": [
-        "demand",
-        "paid",
         "market"
       ],
       "paid_signal": "待验证：查看评论、交易页、服务帖或同类报价，确认是否有真实付费",
@@ -146,8 +29,164 @@
       "source_tier": "vertical",
       "source_type": "rss",
       "review_note": "规则复核：偏资讯，缺少需求/付费/低成本证据，降为观察。",
-      "date": "2026-12-18",
-      "updated_at": "2026-12-18T14:45:54+08:00",
+      "date": "2026-12-19",
+      "updated_at": "2026-12-19T14:29:18+08:00",
+      "scores": {
+        "total": 7.0,
+        "demand": 10,
+        "paid": 10,
+        "low_cost": 7,
+        "asset": 3,
+        "crowding": 2,
+        "risk": 0
+      },
+      "verdict": "观察"
+    },
+    {
+      "id": "rss-https-www-woshipm-com-share-1543836-html",
+      "title": "产品经理如何有效规划成长路径获得更高收入",
+      "track": "AI 工具/服务",
+      "platform": "人人都是产品经理",
+      "source_url": "https://www.woshipm.com/share/1543836.html",
+      "summary": "产品经理的收入增长，从来不是靠年限堆砌或跳槽碰运气。本文直击职业停滞的根源，提出从执行需求到解决问题、从功能到指标、从项目到业务、从个人到组织的四次关键跃迁，并给出数据、商业、影响力三大能力补齐路径，助你用一年时间完成职业跃迁。 产品经理想获得更高收入，不能只靠多做几年，也不能把希望寄托在下一次跳槽。收入增长的核心，是让自己负责的问题变得更重要，让自己的判断更难替代，并且能用结果证明这份价值。 很多产品经理的职业停在了一个尴尬位置：需求做得不少，项目也能按时上线，但收入没有明显增长。原因通常不是不够努力，而是工作价",
+      "evidence": [
+        "人人都是产品经理 出现相关公开信号",
+        "标题或摘要命中需求、付费、低成本验证或平台趋势关键词",
+        "文本中出现付费、报价、成交或接单线索"
+      ],
+      "evidence_types": [
+        "demand",
+        "paid",
+        "low_cost",
+        "market"
+      ],
+      "paid_signal": "待验证：查看评论、交易页、服务帖或同类报价，确认是否有真实付费",
+      "risk_note": "自动采集线索只代表早期信号，需防止把资讯热度误判为可做机会",
+      "first_test": "用关键词在小红书/闲鱼/知乎做二次验证，找 3 个真实需求或报价样本",
+      "asset": "关键词清单、案例库、验证记录、交付模板",
+      "source_tier": "vertical",
+      "source_type": "rss",
+      "review_note": "规则复核：证据链基本成立，可进入看板。",
+      "date": "2026-12-19",
+      "updated_at": "2026-12-19T14:29:18+08:00",
+      "scores": {
+        "total": 7.0,
+        "demand": 10,
+        "paid": 10,
+        "low_cost": 7,
+        "asset": 3,
+        "crowding": 2,
+        "risk": 0
+      },
+      "verdict": "可试"
+    },
+    {
+      "id": "rss-https-www-woshipm-com-ai-6511666-html",
+      "title": "做了4个应用后，我对AI产品商业化的思考",
+      "track": "AI 工具/服务",
+      "platform": "人人都是产品经理",
+      "source_url": "https://www.woshipm.com/ai/6511666.html",
+      "summary": "AI应用开发者如何跨越短期不赚钱的困境，走向真正的商业化？本文作者结合4个AI应用的实战经验，坦诚分享了对AI应用商业化逻辑的深度思考，包括竞争应对、技术积累、用户运营及变现策略，为AI应用开发者提供了一条清晰的盈利路径参考。 这篇文章，分享一下我过去几年历经4个AI应用开发和商业化之后，总结的一些对于AI应用如何实现商业化的一些思考，对于我自己而言，其实也是想清楚作为「AI应用开发者」这条道路的商业逻辑。在这篇文章里面我主要分享几个话题： 1.开发者短期很难通过单纯的「ai应用」快速获得商业变现，而我为何投入这么",
+      "evidence": [
+        "人人都是产品经理 出现相关公开信号",
+        "标题或摘要命中需求、付费、低成本验证或平台趋势关键词",
+        "搜索词指向社媒/社区讨论，需要人工二次抽样确认",
+        "文本中出现付费、报价、成交或接单线索"
+      ],
+      "evidence_types": [
+        "demand",
+        "paid",
+        "low_cost",
+        "social",
+        "market"
+      ],
+      "paid_signal": "待验证：查看评论、交易页、服务帖或同类报价，确认是否有真实付费",
+      "risk_note": "自动采集线索只代表早期信号，需防止把资讯热度误判为可做机会",
+      "first_test": "用关键词在小红书/闲鱼/知乎做二次验证，找 3 个真实需求或报价样本",
+      "asset": "关键词清单、案例库、验证记录、交付模板",
+      "source_tier": "vertical",
+      "source_type": "rss",
+      "review_note": "规则复核：证据链基本成立，可进入看板。",
+      "date": "2026-12-19",
+      "updated_at": "2026-12-19T14:29:18+08:00",
+      "scores": {
+        "total": 7.0,
+        "demand": 10,
+        "paid": 10,
+        "low_cost": 7,
+        "asset": 3,
+        "crowding": 2,
+        "risk": 0
+      },
+      "verdict": "可试"
+    },
+    {
+      "id": "rss-https-www-woshipm-com-ai-6513068-html",
+      "title": "谷歌Gemini Helium实测！同价快一倍，榜单追平Claude Opus 5.5",
+      "track": "AI 工具/服务",
+      "platform": "人人都是产品经理",
+      "source_url": "https://www.woshipm.com/ai/6513068.html",
+      "summary": "谷歌Gemini Helium上线后，很多人以为它是排在Carbon、Neon之后的低配入门档。作者拿它和Gemini 4 Carbon、Claude Opus 5.5等同价位实测：速度几乎快一倍，榜单表现追平顶级模型。成本和能力这次真能兼得？ 昨晚刷动态的时候，发现谷歌刚上线了一个叫 Gemini Helium 的新模型。 前阵子谷歌 DeepMind 员工还在 X 上晒过一张元素周期表模型选择器截图，当时亮起的只有 1 号氢、6 号碳、10 号氖和 18 号氩，右上角 2 号“氦”还灰着留了空位。 发布前谷歌D",
+      "evidence": [
+        "人人都是产品经理 出现相关公开信号",
+        "标题或摘要命中需求、付费、低成本验证或平台趋势关键词",
+        "搜索词指向社媒/社区讨论，需要人工二次抽样确认",
+        "文本中出现付费、报价、成交或接单线索"
+      ],
+      "evidence_types": [
+        "paid",
+        "low_cost",
+        "social",
+        "market"
+      ],
+      "paid_signal": "待验证：查看评论、交易页、服务帖或同类报价，确认是否有真实付费",
+      "risk_note": "自动采集线索只代表早期信号，需防止把资讯热度误判为可做机会",
+      "first_test": "用关键词在小红书/闲鱼/知乎做二次验证，找 3 个真实需求或报价样本",
+      "asset": "关键词清单、案例库、验证记录、交付模板",
+      "source_tier": "vertical",
+      "source_type": "rss",
+      "review_note": "规则复核：证据链基本成立，可进入看板。",
+      "date": "2026-12-19",
+      "updated_at": "2026-12-19T14:29:18+08:00",
+      "scores": {
+        "total": 6.95,
+        "demand": 10,
+        "paid": 10,
+        "low_cost": 7,
+        "asset": 3,
+        "crowding": 3,
+        "risk": 0
+      },
+      "verdict": "可试"
+    },
+    {
+      "id": "rss-https-www-woshipm-com-it-6513103-html",
+      "title": "字节在守，阿里在攻，腾讯在后悔：2027春晚竞标谁最输不起？",
+      "track": "内容/IP/知识产品",
+      "platform": "人人都是产品经理",
+      "source_url": "https://www.woshipm.com/it/6513103.html",
+      "summary": "12月17日央视公布了2027春晚的主题与标识，总导演还是于蕾。相比节目单，作者更好奇谁拿下冠名：从腾讯红包、阿里集五福、百度、抖音到京东……到了AI时代，这份能力沉到模型、算力与生态，最有实力的仍是字节、阿里、腾讯。谁最输不起？ 12月17日，央视发布了2027春晚的主题与标识，总导演不变，还是于蕾。 春晚主题公布了，但人们更期待节目单、演员阵容以及分会场设置等信息还未公布。 其实，相比主题和节目单，我更好奇的是2027年春晚，有哪些企业会拿下春晚的冠名合作。 回顾过去十年，春晚冠名，往往有某种风向标意义。 20",
+      "evidence": [
+        "人人都是产品经理 出现相关公开信号",
+        "标题或摘要命中需求、付费、低成本验证或平台趋势关键词",
+        "搜索词指向社媒/社区讨论，需要人工二次抽样确认",
+        "文本中出现付费、报价、成交或接单线索"
+      ],
+      "evidence_types": [
+        "demand",
+        "paid",
+        "social",
+        "market"
+      ],
+      "paid_signal": "待验证：查看评论、交易页、服务帖或同类报价，确认是否有真实付费",
+      "risk_note": "自动采集线索只代表早期信号，需防止把资讯热度误判为可做机会",
+      "first_test": "用关键词在小红书/闲鱼/知乎做二次验证，找 3 个真实需求或报价样本",
+      "asset": "关键词清单、案例库、验证记录、交付模板",
+      "source_tier": "vertical",
+      "source_type": "rss",
+      "review_note": "规则复核：证据链基本成立，可进入看板。",
+      "date": "2026-12-19",
+      "updated_at": "2026-12-19T14:29:18+08:00",
       "scores": {
         "total": 6.76,
         "demand": 10,
@@ -157,18 +196,18 @@
         "crowding": 2,
         "risk": 0
       },
-      "verdict": "观察"
+      "verdict": "可试"
     },
     {
       "id": "search-query-site-xiaohongshu-com-ai",
       "title": "小红书资料包信号：AI 副业模板与学习路径",
       "track": "内容/IP/知识产品",
       "platform": "小红书/搜索",
-      "source_url": "https://www.bing.com/ck/a?!&&p=5681022104a1255ca51f097ef8955d2d283e0cdf1ba6eff2c1b4e7dbc4d198b8JmltdHM9MTc5NzQ2NTYwMA&ptn=3&ver=2&hsh=4&fclid=2dbf2ac8-d98e-6457-24e4-32fbd8bf65b5&u=a1aHR0cHM6Ly9vcGVuYWkuY29tLw&ntb=1",
+      "source_url": "https://www.bing.com/ck/a?!&&p=d426ac6e95a73f7bf650d9bb2ebf6c6b07dbda82071bc2ba19f7bf41787979e0JmltdHM9MTc5NzU1MjAwMA&ptn=3&ver=2&hsh=4&fclid=2a25f040-f333-6d56-0621-e874f2e56cea&u=a1aHR0cHM6Ly9vcGVuYWkuY29tLw&ntb=1",
       "summary": "围绕“site:xiaohongshu.com AI 副业 模板 接单 资料包”的公开搜索结果已出现，可作为需求抽样入口。",
       "evidence": [
         "公开搜索返回相关结果，说明该方向有可抽样讨论或供给",
-        "搜索样本：OpenAI | Research & Deployment；What is artificial intelligence ( AI )? - IBM；‎Google Gemini",
+        "搜索样本：OpenAI | Research & Deployment；ChatGPT；‎Google Gemini",
         "该层只作为弱信号，需要人工抽样验证评论、报价或服务帖"
       ],
       "evidence_types": [
@@ -183,8 +222,8 @@
       "source_tier": "social",
       "source_type": "search",
       "review_note": "规则复核：搜索层只作为需求假设，需人工补报价/成交证据后再升为可试。",
-      "date": "2026-12-18",
-      "updated_at": "2026-12-18T14:45:59+08:00",
+      "date": "2026-12-19",
+      "updated_at": "2026-12-19T14:29:24+08:00",
       "scores": {
         "total": 6.68,
         "demand": 10,
@@ -201,11 +240,11 @@
       "title": "知乎需求抽样：自动化脚本与轻代运营服务",
       "track": "自动化/代运营",
       "platform": "知乎/搜索",
-      "source_url": "https://www.bing.com/ck/a?!&&p=dabf96b98032f49efbe70a42d18aa3eaee2750842215758ce6041aa7f3aeb36aJmltdHM9MTc5NzQ2NTYwMA&ptn=3&ver=2&hsh=4&fclid=374486dc-c98e-6485-2ec5-9eefc8e465eb&u=a1aHR0cHM6Ly93d3cuY2FsY3VsYXRvci5jb20v&ntb=1",
+      "source_url": "https://www.bing.com/ck/a?!&&p=69058357fd7466ebc575b3dff70717a3277e10ef7249cc364fb30b43e89e50daJmltdHM9MTc5NzU1MjAwMA&ptn=3&ver=2&hsh=4&fclid=3be9d9e3-881a-6988-2609-c1d7897c68ac&u=a1aHR0cHM6Ly93d3cuYW1hem9uLmNhL3NhbnlvLXR2LXJlbW90ZS9zP2s9c2FueW8rdHYrcmVtb3Rl&ntb=1",
       "summary": "围绕“site:zhihu.com 自动化 脚本 代运营 怎么做 收费”的公开搜索结果已出现，可作为需求抽样入口。",
       "evidence": [
         "公开搜索返回相关结果，说明该方向有可抽样讨论或供给",
-        "搜索样本：calculator .com calculate anything, anytime, anywhere；Chegg - Get 24/7 Homework Help | Study Support Across 50+ Subjects；Harvard Referencing Generator & Examples | Chegg Writing",
+        "搜索样本：Amazon.ca: Sanyo Tv Remote；Amazon.ca: Sanyo Smart Tv Remote；Shop Replacement Remotes for Sanyo TVs - Walmart.com",
         "该层只作为弱信号，需要人工抽样验证评论、报价或服务帖"
       ],
       "evidence_types": [
@@ -220,8 +259,8 @@
       "source_tier": "social",
       "source_type": "search",
       "review_note": "规则复核：搜索层只作为需求假设，需人工补报价/成交证据后再升为可试。",
-      "date": "2026-12-18",
-      "updated_at": "2026-12-18T14:46:00+08:00",
+      "date": "2026-12-19",
+      "updated_at": "2026-12-19T14:29:26+08:00",
       "scores": {
         "total": 6.68,
         "demand": 10,
@@ -259,7 +298,7 @@
       "source_type": "manual",
       "review_note": "规则复核：证据链基本成立，可进入看板。",
       "date": "2026-05-21",
-      "updated_at": "2026-12-18T14:45:49+08:00",
+      "updated_at": "2026-12-19T14:29:13+08:00",
       "scores": {
         "total": 6.59,
         "demand": 8,
@@ -276,7 +315,7 @@
       "title": "闲鱼轻服务信号：AI 简历、PPT 与文案代做",
       "track": "平台轻服务",
       "platform": "闲鱼/搜索",
-      "source_url": "https://www.bing.com/ck/a?!&&p=cb33dac1b91921083b8d4d4af4ed1bcdd9fe38a7b657c250efb5cf216ba7a740JmltdHM9MTc5NzQ2NTYwMA&ptn=3&ver=2&hsh=4&fclid=346b2241-d447-6bf7-3bc5-3a72d5f86abf&u=a1aHR0cHM6Ly93d3cuZ29vZmlzaC5jb20v&ntb=1",
+      "source_url": "https://www.bing.com/ck/a?!&&p=ff6cef04bafd78bd4c8ebbda9c5d0ab23571d7bb9ef2f09fd015fb36fbd25a5bJmltdHM9MTc5NzU1MjAwMA&ptn=3&ver=2&hsh=4&fclid=06cbf34d-10d6-6189-260e-eb791147602c&u=a1aHR0cHM6Ly93d3cuZ29vZmlzaC5jb20v&ntb=1",
       "summary": "围绕“闲鱼 AI 简历 PPT 代做 接单 报价”的公开搜索结果已出现，可作为需求抽样入口。",
       "evidence": [
         "公开搜索返回相关结果，说明该方向有可抽样讨论或供给",
@@ -295,8 +334,8 @@
       "source_tier": "social",
       "source_type": "search",
       "review_note": "规则复核：搜索层只作为需求假设，需人工补报价/成交证据后再升为可试。",
-      "date": "2026-12-18",
-      "updated_at": "2026-12-18T14:45:59+08:00",
+      "date": "2026-12-19",
+      "updated_at": "2026-12-19T14:29:25+08:00",
       "scores": {
         "total": 6.57,
         "demand": 10,
@@ -309,15 +348,51 @@
       "verdict": "观察"
     },
     {
+      "id": "rss-https-www-woshipm-com-share-6512890-html",
+      "title": "制造业数字化实战：ERP切换中的数据迁移与业务承接",
+      "track": "平台轻服务",
+      "platform": "人人都是产品经理",
+      "source_url": "https://www.woshipm.com/share/6512890.html",
+      "summary": "系统切换不只是技术迁移，更是业务连续性的考验。本文以门窗企业自研OMS替换旧ERP为例，聚焦订单、收款与结算的存量数据承接，拆解客户映射、余额核定、状态衔接等关键环节，为涉及系统迁移的产品与运营人员提供可落地的实战参考。 旧系统里的订单已经发货，款还没结完，到了新系统里，这笔业务该从哪一步继续？ 客户以前交过的钱、已经使用的返利、还被冻结的金额，换了系统以后，各自还剩多少、能怎么用？ 这几个问题，决定了系统切换后业务能不能继续往下走。 X公司是门窗头部制造企业。随着业务发展，原来相对封闭的ERP越来越难兼顾IPO审",
+      "evidence": [
+        "人人都是产品经理 出现相关公开信号",
+        "标题或摘要命中需求、付费、低成本验证或平台趋势关键词",
+        "文本中出现付费、报价、成交或接单线索"
+      ],
+      "evidence_types": [
+        "paid",
+        "market"
+      ],
+      "paid_signal": "待验证：查看评论、交易页、服务帖或同类报价，确认是否有真实付费",
+      "risk_note": "自动采集线索只代表早期信号，需防止把资讯热度误判为可做机会",
+      "first_test": "用关键词在小红书/闲鱼/知乎做二次验证，找 3 个真实需求或报价样本",
+      "asset": "关键词清单、案例库、验证记录、交付模板",
+      "source_tier": "vertical",
+      "source_type": "rss",
+      "review_note": "规则复核：偏资讯，缺少需求/付费/低成本证据，降为观察。",
+      "date": "2026-12-19",
+      "updated_at": "2026-12-19T14:29:18+08:00",
+      "scores": {
+        "total": 6.45,
+        "demand": 10,
+        "paid": 10,
+        "low_cost": 6,
+        "asset": 3,
+        "crowding": 2,
+        "risk": 0
+      },
+      "verdict": "观察"
+    },
+    {
       "id": "search-query-site-zhihu-com-ai",
       "title": "知乎需求抽样：AI 副业入门、接单与付费验证",
       "track": "AI 工具/服务",
       "platform": "知乎/搜索",
-      "source_url": "https://www.bing.com/ck/a?!&&p=3290106199e09df9548f86771aa4359d0e29a00efa2d3724bf79c43c8504239cJmltdHM9MTc5NzQ2NTYwMA&ptn=3&ver=2&hsh=4&fclid=22ad103f-0f2e-6416-0b2f-080c0ee46581&u=a1aHR0cHM6Ly9vcGVuYWkuY29tLw&ntb=1",
+      "source_url": "https://www.bing.com/ck/a?!&&p=b9e6a1964c13b7ff07a13cdb2929fa00ad7567508a78b5832ded8b791e72425aJmltdHM9MTc5NzU1MjAwMA&ptn=3&ver=2&hsh=4&fclid=054ded7c-049b-65c8-386b-f54805a764bc&u=a1aHR0cHM6Ly9vcGVuYWkuY29tLw&ntb=1",
       "summary": "围绕“site:zhihu.com AI 副业 怎么做 付费 接单”的公开搜索结果已出现，可作为需求抽样入口。",
       "evidence": [
         "公开搜索返回相关结果，说明该方向有可抽样讨论或供给",
-        "搜索样本：OpenAI | Research & Deployment；What is artificial intelligence ( AI )? - IBM；‎Google Gemini",
+        "搜索样本：OpenAI | Research & Deployment；ChatGPT；‎Google Gemini",
         "该层只作为弱信号，需要人工抽样验证评论、报价或服务帖"
       ],
       "evidence_types": [
@@ -332,8 +407,8 @@
       "source_tier": "social",
       "source_type": "search",
       "review_note": "规则复核：搜索层只作为需求假设，需人工补报价/成交证据后再升为可试。",
-      "date": "2026-12-18",
-      "updated_at": "2026-12-18T14:45:50+08:00",
+      "date": "2026-12-19",
+      "updated_at": "2026-12-19T14:29:14+08:00",
       "scores": {
         "total": 6.39,
         "demand": 10,
@@ -371,7 +446,7 @@
       "source_type": "manual",
       "review_note": "规则复核：证据链基本成立，可进入看板。",
       "date": "2026-05-21",
-      "updated_at": "2026-12-18T14:45:49+08:00",
+      "updated_at": "2026-12-19T14:29:13+08:00",
       "scores": {
         "total": 6.28,
         "demand": 8,
@@ -379,6 +454,43 @@
         "low_cost": 8,
         "asset": 4,
         "crowding": 3,
+        "risk": 0
+      },
+      "verdict": "可试"
+    },
+    {
+      "id": "rss-https-sspai-com-prime-story-inside-release-notes-261218",
+      "title": "具透 Plus：近期你可能感兴趣的小众硬件和外设",
+      "track": "内容/IP/知识产品",
+      "platform": "少数派",
+      "source_url": "https://sspai.com/prime/story/inside-release-notes-261218",
+      "summary": "iPhone13mini，现（拟）以Android提供考验小屏手机党诚意的时刻（又）到了。2022年，因为找不到合适的屏幕供应商，Pebble创始人EricMigicovsky提出的SmallAndr ...查看全文本文为会员文章，出自《单篇文章》，订阅后可阅读全文。",
+      "evidence": [
+        "少数派 出现相关公开信号",
+        "标题或摘要命中需求、付费、低成本验证或平台趋势关键词"
+      ],
+      "evidence_types": [
+        "paid",
+        "low_cost",
+        "social",
+        "market"
+      ],
+      "paid_signal": "待验证：查看评论、交易页、服务帖或同类报价，确认是否有真实付费",
+      "risk_note": "自动采集线索只代表早期信号，需防止把资讯热度误判为可做机会",
+      "first_test": "用关键词在小红书/闲鱼/知乎做二次验证，找 3 个真实需求或报价样本",
+      "asset": "关键词清单、案例库、验证记录、交付模板",
+      "source_tier": "vertical",
+      "source_type": "rss",
+      "review_note": "规则复核：证据链基本成立，可进入看板。",
+      "date": "2026-12-19",
+      "updated_at": "2026-12-19T14:29:16+08:00",
+      "scores": {
+        "total": 6.13,
+        "demand": 8,
+        "paid": 8,
+        "low_cost": 7,
+        "asset": 3,
+        "crowding": 2,
         "risk": 0
       },
       "verdict": "可试"
@@ -407,8 +519,8 @@
       "source_tier": "vertical",
       "source_type": "rss",
       "review_note": "规则复核：证据链基本成立，可进入看板。",
-      "date": "2026-12-18",
-      "updated_at": "2026-12-18T14:45:52+08:00",
+      "date": "2026-12-19",
+      "updated_at": "2026-12-19T14:29:16+08:00",
       "scores": {
         "total": 6.13,
         "demand": 8,
@@ -444,8 +556,8 @@
       "source_tier": "vertical",
       "source_type": "rss",
       "review_note": "规则复核：证据链基本成立，可进入看板。",
-      "date": "2026-12-18",
-      "updated_at": "2026-12-18T14:45:52+08:00",
+      "date": "2026-12-19",
+      "updated_at": "2026-12-19T14:29:16+08:00",
       "scores": {
         "total": 6.13,
         "demand": 8,
@@ -481,8 +593,8 @@
       "source_tier": "vertical",
       "source_type": "rss",
       "review_note": "规则复核：偏资讯，缺少需求/付费/低成本证据，降为观察。",
-      "date": "2026-12-18",
-      "updated_at": "2026-12-18T14:45:52+08:00",
+      "date": "2026-12-19",
+      "updated_at": "2026-12-19T14:29:16+08:00",
       "scores": {
         "total": 6.13,
         "demand": 8,
@@ -495,14 +607,14 @@
       "verdict": "观察"
     },
     {
-      "id": "rss-https-sspai-com-prime-story-post-quantum-migration-under-the-hood",
-      "title": "有关后量子加密，你值得了解的这些事",
+      "id": "rss-https-www-woshipm-com-ai-6513085-html",
+      "title": "教你用WorkBuddy生成3D仿真工厂",
       "track": "AI 工具/服务",
-      "platform": "少数派",
-      "source_url": "https://sspai.com/prime/story/post-quantum-migration-under-the-hood",
-      "summary": "在此前的《向后量子密码学的提前迁移》中，我们介绍了最近AI在数学研究上的进展，如何打乱了密码学界原本为应对量子计算而制定的迁移计划。本文中，我们继续这个话题，从一次具体的上网经历出发，聊聊这些变化和你 ...查看全文本文为会员文章，出自《单篇文章》，订阅后可阅读全文。",
+      "platform": "人人都是产品经理",
+      "source_url": "https://www.woshipm.com/ai/6513085.html",
+      "summary": "所谓3D仿真工厂，其实是一个能在html网页里实时运行的模拟模型，可拖动、放大、暂停。用WorkBuddy做，建模效果取决于大模型能力；从素材准备、搭环境，到一句话生成工厂、多轮对话打磨，作者整理了完整流程，还聊了第一版到底够不够用。 所谓的3D仿真工厂，其实就是一个可运行的实时3D模拟模型。在html网页上进行展示，可以通过鼠标进行拖动，放大以及暂停播放这类操作。当然，3D建模效果的好坏，取决于大语言模型的能力。 像这种3D仿真工厂模型的应用场景还是挺广泛的，比如设计师可以搭建出来作为效果的演示。公司或工厂的小伙",
       "evidence": [
-        "少数派 出现相关公开信号",
+        "人人都是产品经理 出现相关公开信号",
         "标题或摘要命中需求、付费、低成本验证或平台趋势关键词"
       ],
       "evidence_types": [
@@ -518,8 +630,8 @@
       "source_tier": "vertical",
       "source_type": "rss",
       "review_note": "规则复核：证据链基本成立，可进入看板。",
-      "date": "2026-12-18",
-      "updated_at": "2026-12-18T14:45:52+08:00",
+      "date": "2026-12-19",
+      "updated_at": "2026-12-19T14:29:18+08:00",
       "scores": {
         "total": 6.13,
         "demand": 8,
@@ -532,18 +644,19 @@
       "verdict": "可试"
     },
     {
-      "id": "rss-https-sspai-com-post-118379",
-      "title": "用好 AI 的第一步：折腾提示词之前，先搞懂数据安全",
-      "track": "AI 工具/服务",
-      "platform": "少数派",
-      "source_url": "https://sspai.com/post/118379",
-      "summary": "用任何 AI 工具之前，先弄清自己的数据从哪来、到哪去，我认为比先学什么技巧都更有长期价值。查看全文",
+      "id": "rss-https-www-woshipm-com-share-6513093-html",
+      "title": "裂变打卡送礼，换来的除了”打卡成功”，还剩什么？",
+      "track": "内容/IP/知识产品",
+      "platform": "人人都是产品经理",
+      "source_url": "https://www.woshipm.com/share/6513093.html",
+      "summary": "打卡送礼、联名装置、网红墙……品牌用钩子买来的，往往只是一万个“动作”，而非一句真话。本文拆解激励机制的致命陷阱：表达一旦被标价便当场死亡，峰值传播终将衰减，唯有让用户动手、留下可复述的经历，才能把流量沉淀为品牌资产。 先回答标题这个反问：什么也不剩。 你去一家联名咖啡店。杯套上是联名的角色和美术，好看，讲究，透着一股&#8221;我不催你、但你会想拍&#8221;的克制。店里有一面专门为出片设计的墙，收银台角上一张小卡，印着话题标签——没有一句&#8221;晒图送礼&#8221;，体面得很。一排人举着手机，对着同",
       "evidence": [
-        "少数派 出现相关公开信号",
-        "标题或摘要命中需求、付费、低成本验证或平台趋势关键词"
+        "人人都是产品经理 出现相关公开信号",
+        "标题或摘要命中需求、付费、低成本验证或平台趋势关键词",
+        "搜索词指向社媒/社区讨论，需要人工二次抽样确认"
       ],
       "evidence_types": [
-        "paid",
+        "demand",
         "low_cost",
         "social",
         "market"
@@ -554,27 +667,27 @@
       "asset": "关键词清单、案例库、验证记录、交付模板",
       "source_tier": "vertical",
       "source_type": "rss",
-      "review_note": "规则复核：证据链基本成立，可进入看板。",
-      "date": "2026-12-18",
-      "updated_at": "2026-12-18T14:45:52+08:00",
+      "review_note": "规则复核：偏资讯，缺少需求/付费/低成本证据，降为观察。",
+      "date": "2026-12-19",
+      "updated_at": "2026-12-19T14:29:18+08:00",
       "scores": {
         "total": 6.13,
-        "demand": 8,
-        "paid": 8,
+        "demand": 9,
+        "paid": 7,
         "low_cost": 7,
         "asset": 3,
         "crowding": 2,
         "risk": 0
       },
-      "verdict": "可试"
+      "verdict": "观察"
     },
     {
-      "id": "rss-https-www-woshipm-com-ai-6512331-html",
-      "title": "Coze 是真的没了，那我们还要学工作流吗？",
+      "id": "rss-https-www-woshipm-com-ai-6513052-html",
+      "title": "几个月前还被说掉队，Google 怎么靠 Gemini 4 翻盘？",
       "track": "AI 工具/服务",
       "platform": "人人都是产品经理",
-      "source_url": "https://www.woshipm.com/ai/6512331.html",
-      "summary": "12月11日起Coze正式升级为TRAE轻量版，域名与品牌标识一起更换，这款明星工作流产品事实上退场。字节为什么收拢Coze？低代码工作流平台还有没有用、Workflow范式会不会被Agent取代？三个问题其实该分开看。 上个月Coze官方宣布下线企业版，到现在仅过去一个多月时间。 TRAE 产品线上周官宣，从 12 月 11 号起，Coze 正式升级为 TRAE 轻量版，各应用端口启用全新名称和品牌标识，同时coze的域名也将切换到新的域名。 这意味着Coze这款曾经的明星产品彻底退出了历史舞台！ 再见了，Coz",
+      "source_url": "https://www.woshipm.com/ai/6513052.html",
+      "summary": "三四个月前硅谷还在唱衰Google，DeepMind每隔两三周就发一个模型，从Argon、Carbon到Hydrogen和Neon接连登场。背后是后训练重心转向打磨手感：哪怕放弃2%的榜分，也要换一个更顺手的模型，这场翻盘怎么做到的？ 三四个月前，硅谷到处都在唱衰 Google。那阵子 Gemini 3.1 发完之后沉寂了很久，Jeff Dean 离职创业，Demis 也调去了 Google 内部的其他板块，不少人觉得 Google 在大模型这场仗里已经掉队了，再也追不上来。结果到了 2026 年 10 月和 11",
       "evidence": [
         "人人都是产品经理 出现相关公开信号",
         "标题或摘要命中需求、付费、低成本验证或平台趋势关键词"
@@ -591,8 +704,8 @@
       "source_tier": "vertical",
       "source_type": "rss",
       "review_note": "规则复核：偏资讯，缺少需求/付费/低成本证据，降为观察。",
-      "date": "2026-12-18",
-      "updated_at": "2026-12-18T14:45:54+08:00",
+      "date": "2026-12-19",
+      "updated_at": "2026-12-19T14:29:18+08:00",
       "scores": {
         "total": 6.13,
         "demand": 9,
@@ -600,77 +713,6 @@
         "low_cost": 7,
         "asset": 3,
         "crowding": 2,
-        "risk": 0
-      },
-      "verdict": "观察"
-    },
-    {
-      "id": "rss-https-www-woshipm-com-ai-6511487-html",
-      "title": "AI时代的基建，产品经理向理数据库实战笔记",
-      "track": "AI 工具/服务",
-      "platform": "人人都是产品经理",
-      "source_url": "https://www.woshipm.com/ai/6511487.html",
-      "summary": "向量数据库正在成为 AI 系统的基础设施，但选型远不止“能不能搜到”这么简单。本文从产品视角拆解 Qdrant 的能力边界：过滤如何进入检索、多路召回如何一次完成、租户隔离如何影响体验，并结合 FAZ、Bayer、Dailymotion 等案例，讲清选型、部署与集成背后的产品决策逻辑。 一、Qdrant 是什么？ Qdrant 是一个开源向量数据库，核心引擎用 Rust 写成。它把文本、图片、音频等内容编码成高维向量存下来，查询时按距离找出最相近的一批点，而不是按字段做等值匹配；换个说法，是把每份内容变成一组数字坐",
-      "evidence": [
-        "人人都是产品经理 出现相关公开信号",
-        "标题或摘要命中需求、付费、低成本验证或平台趋势关键词"
-      ],
-      "evidence_types": [
-        "demand",
-        "low_cost",
-        "market"
-      ],
-      "paid_signal": "待验证：查看评论、交易页、服务帖或同类报价，确认是否有真实付费",
-      "risk_note": "自动采集线索只代表早期信号，需防止把资讯热度误判为可做机会",
-      "first_test": "用关键词在小红书/闲鱼/知乎做二次验证，找 3 个真实需求或报价样本",
-      "asset": "关键词清单、案例库、验证记录、交付模板",
-      "source_tier": "vertical",
-      "source_type": "rss",
-      "review_note": "规则复核：偏资讯，缺少需求/付费/低成本证据，降为观察。",
-      "date": "2026-12-18",
-      "updated_at": "2026-12-18T14:45:54+08:00",
-      "scores": {
-        "total": 6.06,
-        "demand": 8,
-        "paid": 7,
-        "low_cost": 7,
-        "asset": 4,
-        "crowding": 2,
-        "risk": 0
-      },
-      "verdict": "观察"
-    },
-    {
-      "id": "rss-https-www-woshipm-com-ai-6512358-html",
-      "title": "我用 GPT-6.3Astra + Tripo 打造了一座能逛能玩的 3D 美食江湖（附教程）",
-      "track": "AI 工具/服务",
-      "platform": "人人都是产品经理",
-      "source_url": "https://www.woshipm.com/ai/6512358.html",
-      "summary": "只让GPT-6.3 Astra直调Blender，模型放大细节就粗糙；加上专业3D大模型Tripo H3.5后，铜锅、玉碗、舞狮、廊桥的纹样与镂空都能保住。作者把中餐申遗题材做成一座能逛能玩的3D美食江湖，从拆资产到烘焙贴图都写进了教程。 最近我发现很多人用 GPT-6.3 Astra 直接调用 Blender 做了很多意思的 3D 场景，甚至在网上引起了一阵 3D 制作的热情。 我发现这样纯做出来的虽然整体还是很不错的，但禁不住放大细节，在细节还原、立体层次和材质上，还是有些粗糙的，就比如我复刻的圆明园。 说明现",
-      "evidence": [
-        "人人都是产品经理 出现相关公开信号",
-        "标题或摘要命中需求、付费、低成本验证或平台趋势关键词"
-      ],
-      "evidence_types": [
-        "demand",
-        "low_cost"
-      ],
-      "paid_signal": "待验证：查看评论、交易页、服务帖或同类报价，确认是否有真实付费",
-      "risk_note": "自动采集线索只代表早期信号，需防止把资讯热度误判为可做机会",
-      "first_test": "用关键词在小红书/闲鱼/知乎做二次验证，找 3 个真实需求或报价样本",
-      "asset": "关键词清单、案例库、验证记录、交付模板",
-      "source_tier": "vertical",
-      "source_type": "rss",
-      "review_note": "规则复核：偏资讯，缺少需求/付费/低成本证据，降为观察。",
-      "date": "2026-12-18",
-      "updated_at": "2026-12-18T14:45:54+08:00",
-      "scores": {
-        "total": 6.0,
-        "demand": 9,
-        "paid": 7,
-        "low_cost": 8,
-        "asset": 3,
-        "crowding": 3,
         "risk": 0
       },
       "verdict": "观察"
@@ -698,7 +740,7 @@
       "source_type": "manual",
       "review_note": "规则复核：证据链基本成立，可进入看板。",
       "date": "2026-05-21",
-      "updated_at": "2026-12-18T14:45:49+08:00",
+      "updated_at": "2026-12-19T14:29:13+08:00",
       "scores": {
         "total": 5.94,
         "demand": 6,
@@ -711,85 +753,12 @@
       "verdict": "可试"
     },
     {
-      "id": "rss-https-www-woshipm-com-share-6512337-html",
-      "title": "京东做了一个“云游咚咚”App，为交通出行类工具",
-      "track": "平台轻服务",
-      "platform": "人人都是产品经理",
-      "source_url": "https://www.woshipm.com/share/6512337.html",
-      "summary": "京东旗下孙公司悄悄做了一个出行App“云游咚咚”，目前只在昆明运营：以公交地铁乘车码为基础，叠加本地景点、路线规划与电单车。避开网约车这片红海，它想试试本地生活里一条更轻的出行路，能不能成还是个问号。 京东做了一个出行类App“云游咚咚”，产品上线已有一段时间，所有者为京东旗下孙公司。 当前产品服务仅开放昆明一地。产品以公交地铁乘车码为基础载体，叠加本地景点、路线规划等能力，电单车运力也交由本地合作方承接，是京东在本地生活赛道的一次轻量化试点。 有出行行业人士表示：相比外卖业务，出行行业尤其是网约车有更高的门槛，当",
-      "evidence": [
-        "人人都是产品经理 出现相关公开信号",
-        "标题或摘要命中需求、付费、低成本验证或平台趋势关键词",
-        "搜索词指向社媒/社区讨论，需要人工二次抽样确认"
-      ],
-      "evidence_types": [
-        "demand",
-        "social",
-        "market"
-      ],
-      "paid_signal": "待验证：查看评论、交易页、服务帖或同类报价，确认是否有真实付费",
-      "risk_note": "自动采集线索只代表早期信号，需防止把资讯热度误判为可做机会",
-      "first_test": "用关键词在小红书/闲鱼/知乎做二次验证，找 3 个真实需求或报价样本",
-      "asset": "关键词清单、案例库、验证记录、交付模板",
-      "source_tier": "vertical",
-      "source_type": "rss",
-      "review_note": "规则复核：偏资讯，缺少需求/付费/低成本证据，降为观察。",
-      "date": "2026-12-18",
-      "updated_at": "2026-12-18T14:45:54+08:00",
-      "scores": {
-        "total": 5.9,
-        "demand": 9,
-        "paid": 7,
-        "low_cost": 6,
-        "asset": 3,
-        "crowding": 2,
-        "risk": 0
-      },
-      "verdict": "观察"
-    },
-    {
-      "id": "rss-https-www-woshipm-com-ai-6512343-html",
-      "title": "法天使常金光：法务AI，如何从能用到敢用？",
-      "track": "AI 工具/服务",
-      "platform": "人人都是产品经理",
-      "source_url": "https://www.woshipm.com/ai/6512343.html",
-      "summary": "一个20人左右的法务团队，工作能拆成80个场景，但今天最敢被AI接手的还不到一半。法天使常金光常年在一线跑企业法务，他说几乎没哪家公司敢说合同让AI审完法律人就能完全不看；问题不在工具强不强，而在组织能不能验证它。 「敢用」背后，是一套可反复验证的组织能力。 说到AI审合同，很多人的第一反应是，这事AI应该能干。 合同是文字，法律意见也是文字，而大模型最擅长的恰恰是文字。既然AI会读、会写、会总结，照理说也该会审。 但真到了企业里，好像没这么简单。前阵子我们采访了法天使法务AI创始人常金光老师，他常年在一线跟企业法",
-      "evidence": [
-        "人人都是产品经理 出现相关公开信号",
-        "标题或摘要命中需求、付费、低成本验证或平台趋势关键词"
-      ],
-      "evidence_types": [
-        "demand",
-        "low_cost",
-        "market"
-      ],
-      "paid_signal": "待验证：查看评论、交易页、服务帖或同类报价，确认是否有真实付费",
-      "risk_note": "自动采集线索只代表早期信号，需防止把资讯热度误判为可做机会",
-      "first_test": "用关键词在小红书/闲鱼/知乎做二次验证，找 3 个真实需求或报价样本",
-      "asset": "关键词清单、案例库、验证记录、交付模板",
-      "source_tier": "vertical",
-      "source_type": "rss",
-      "review_note": "规则复核：偏资讯，缺少需求/付费/低成本证据，降为观察。",
-      "date": "2026-12-18",
-      "updated_at": "2026-12-18T14:45:54+08:00",
-      "scores": {
-        "total": 5.87,
-        "demand": 8,
-        "paid": 7,
-        "low_cost": 7,
-        "asset": 3,
-        "crowding": 3,
-        "risk": 0
-      },
-      "verdict": "观察"
-    },
-    {
-      "id": "rss-https-www-producthunt-com-products-google",
-      "title": "Gemini Live 1 & Gemini Live Duplex 1",
+      "id": "rss-https-www-producthunt-com-products-agentcall-3",
+      "title": "Agentcall",
       "track": "AI 工具/服务",
       "platform": "Product Hunt",
-      "source_url": "https://www.producthunt.com/products/google",
-      "summary": "Real-time AI that sees, listens and speaks simultaneously Discussion | Link",
+      "source_url": "https://www.producthunt.com/products/agentcall-3",
+      "summary": "Your AI agents join meetings and speak 90+ languages Discussion | Link",
       "evidence": [
         "Product Hunt 出现相关公开信号",
         "标题或摘要命中需求、付费、低成本验证或平台趋势关键词"
@@ -807,8 +776,8 @@
       "source_tier": "market",
       "source_type": "rss",
       "review_note": "规则复核：证据链基本成立，可进入看板。",
-      "date": "2026-12-18",
-      "updated_at": "2026-12-18T14:45:56+08:00",
+      "date": "2026-12-19",
+      "updated_at": "2026-12-19T14:29:23+08:00",
       "scores": {
         "total": 5.87,
         "demand": 8,
@@ -821,49 +790,12 @@
       "verdict": "可试"
     },
     {
-      "id": "rss-https-www-producthunt-com-products-vibe-buddy",
-      "title": "Vibe Buddy",
-      "track": "AI 工具/服务",
-      "platform": "Product Hunt",
-      "source_url": "https://www.producthunt.com/products/vibe-buddy",
-      "summary": "The desk robot that keeps an eye on your AI Discussion | Link",
-      "evidence": [
-        "Product Hunt 出现相关公开信号",
-        "标题或摘要命中需求、付费、低成本验证或平台趋势关键词"
-      ],
-      "evidence_types": [
-        "paid",
-        "low_cost",
-        "social",
-        "market"
-      ],
-      "paid_signal": "待验证：查看评论、交易页、服务帖或同类报价，确认是否有真实付费",
-      "risk_note": "自动采集线索只代表早期信号，需防止把资讯热度误判为可做机会",
-      "first_test": "从新产品里拆一个更窄的中文服务包，做 1 个落地页或服务帖验证咨询",
-      "asset": "关键词清单、案例库、验证记录、交付模板",
-      "source_tier": "market",
-      "source_type": "rss",
-      "review_note": "规则复核：证据链基本成立，可进入看板。",
-      "date": "2026-12-18",
-      "updated_at": "2026-12-18T14:45:56+08:00",
-      "scores": {
-        "total": 5.87,
-        "demand": 8,
-        "paid": 8,
-        "low_cost": 7,
-        "asset": 3,
-        "crowding": 2,
-        "risk": 0
-      },
-      "verdict": "可试"
-    },
-    {
-      "id": "rss-https-www-producthunt-com-products-keyplar",
-      "title": "Keyplar",
+      "id": "rss-https-www-producthunt-com-products-revolte",
+      "title": "Revolte 2.0",
       "track": "内容/IP/知识产品",
       "platform": "Product Hunt",
-      "source_url": "https://www.producthunt.com/products/keyplar",
-      "summary": "License keys, downloads & a customer portal for Stripe Discussion | Link",
+      "source_url": "https://www.producthunt.com/products/revolte",
+      "summary": "Your always-on software factory. You approve what ships. Discussion | Link",
       "evidence": [
         "Product Hunt 出现相关公开信号",
         "标题或摘要命中需求、付费、低成本验证或平台趋势关键词"
@@ -881,8 +813,8 @@
       "source_tier": "market",
       "source_type": "rss",
       "review_note": "规则复核：证据链基本成立，可进入看板。",
-      "date": "2026-12-18",
-      "updated_at": "2026-12-18T14:45:56+08:00",
+      "date": "2026-12-19",
+      "updated_at": "2026-12-19T14:29:23+08:00",
       "scores": {
         "total": 5.87,
         "demand": 8,
@@ -895,383 +827,21 @@
       "verdict": "可试"
     },
     {
-      "id": "rss-https-ipulseai-com-my-wealth",
-      "title": "Show HN: My Wealth – Multi-Currency Net Worth and Portfolio Tracker",
-      "track": "AI 工具/服务",
-      "platform": "Hacker News",
-      "source_url": "https://ipulseai.com/my-wealth",
-      "summary": "Article URL: https://ipulseai.com/my-wealth Comments URL: https://news.ycombinator.com/item?id=50947394 Points: 1 # Comments: 0",
-      "evidence": [
-        "Hacker News 出现相关公开信号",
-        "标题或摘要命中需求、付费、低成本验证或平台趋势关键词"
-      ],
-      "evidence_types": [
-        "paid",
-        "low_cost",
-        "social",
-        "market"
-      ],
-      "paid_signal": "待验证：查看评论、交易页、服务帖或同类报价，确认是否有真实付费",
-      "risk_note": "自动采集线索只代表早期信号，需防止把资讯热度误判为可做机会",
-      "first_test": "用关键词在小红书/闲鱼/知乎做二次验证，找 3 个真实需求或报价样本",
-      "asset": "关键词清单、案例库、验证记录、交付模板",
-      "source_tier": "market",
-      "source_type": "rss",
-      "review_note": "规则复核：证据链基本成立，可进入看板。",
-      "date": "2026-12-18",
-      "updated_at": "2026-12-18T14:45:58+08:00",
-      "scores": {
-        "total": 5.87,
-        "demand": 8,
-        "paid": 8,
-        "low_cost": 7,
-        "asset": 3,
-        "crowding": 2,
-        "risk": 0
-      },
-      "verdict": "可试"
-    },
-    {
-      "id": "rss-https-sqlite-org-forum-forumpost-3609795cdc8d",
-      "title": "Show HN: SQLite's canonical JavaScript/WASM now builds without Emscripten",
-      "track": "AI 工具/服务",
-      "platform": "Hacker News",
-      "source_url": "https://sqlite.org/forum/forumpost/3609795cdc8d",
-      "summary": "As the maintainer of sqlite.org/wasm and its related code, it brings me great pleasure to have reached a 4.5-year-old milestone in the project:The project's canonical JS/WASM build no longer requires Emscripten. It can build with any clang capable of generatin",
-      "evidence": [
-        "Hacker News 出现相关公开信号",
-        "标题或摘要命中需求、付费、低成本验证或平台趋势关键词"
-      ],
-      "evidence_types": [
-        "paid",
-        "low_cost",
-        "social",
-        "market"
-      ],
-      "paid_signal": "待验证：查看评论、交易页、服务帖或同类报价，确认是否有真实付费",
-      "risk_note": "自动采集线索只代表早期信号，需防止把资讯热度误判为可做机会",
-      "first_test": "用关键词在小红书/闲鱼/知乎做二次验证，找 3 个真实需求或报价样本",
-      "asset": "关键词清单、案例库、验证记录、交付模板",
-      "source_tier": "market",
-      "source_type": "rss",
-      "review_note": "规则复核：证据链基本成立，可进入看板。",
-      "date": "2026-12-18",
-      "updated_at": "2026-12-18T14:45:58+08:00",
-      "scores": {
-        "total": 5.87,
-        "demand": 8,
-        "paid": 8,
-        "low_cost": 7,
-        "asset": 3,
-        "crowding": 2,
-        "risk": 0
-      },
-      "verdict": "可试"
-    },
-    {
-      "id": "rss-https-paintedfate-com",
-      "title": "Show HN: I work on LLMs and I turned Chinese metaphysics into ink paintings",
-      "track": "AI 工具/服务",
-      "platform": "Hacker News",
-      "source_url": "https://paintedfate.com/",
-      "summary": "Article URL: https://paintedfate.com/ Comments URL: https://news.ycombinator.com/item?id=50946966 Points: 2 # Comments: 0",
-      "evidence": [
-        "Hacker News 出现相关公开信号",
-        "标题或摘要命中需求、付费、低成本验证或平台趋势关键词"
-      ],
-      "evidence_types": [
-        "paid",
-        "low_cost",
-        "social",
-        "market"
-      ],
-      "paid_signal": "待验证：查看评论、交易页、服务帖或同类报价，确认是否有真实付费",
-      "risk_note": "自动采集线索只代表早期信号，需防止把资讯热度误判为可做机会",
-      "first_test": "用关键词在小红书/闲鱼/知乎做二次验证，找 3 个真实需求或报价样本",
-      "asset": "关键词清单、案例库、验证记录、交付模板",
-      "source_tier": "market",
-      "source_type": "rss",
-      "review_note": "规则复核：证据链基本成立，可进入看板。",
-      "date": "2026-12-18",
-      "updated_at": "2026-12-18T14:45:58+08:00",
-      "scores": {
-        "total": 5.87,
-        "demand": 8,
-        "paid": 8,
-        "low_cost": 7,
-        "asset": 3,
-        "crowding": 2,
-        "risk": 0
-      },
-      "verdict": "可试"
-    },
-    {
-      "id": "rss-https-clackinator-explosion-fun",
-      "title": "Show HN: Clackinator – Mechanical keyboard sounds for Mac",
-      "track": "AI 工具/服务",
-      "platform": "Hacker News",
-      "source_url": "https://clackinator.explosion.fun/",
-      "summary": "There was another keyboard noise tool, but it was paid. There was another that was free, but it was huge. It was over 300 megabytes. And I was like, why the hell is a noise making tool over 300 megabytes?So I had GPT write code for a noise making tool. And sin",
-      "evidence": [
-        "Hacker News 出现相关公开信号",
-        "标题或摘要命中需求、付费、低成本验证或平台趋势关键词"
-      ],
-      "evidence_types": [
-        "paid",
-        "low_cost",
-        "social",
-        "market"
-      ],
-      "paid_signal": "待验证：查看评论、交易页、服务帖或同类报价，确认是否有真实付费",
-      "risk_note": "自动采集线索只代表早期信号，需防止把资讯热度误判为可做机会",
-      "first_test": "用关键词在小红书/闲鱼/知乎做二次验证，找 3 个真实需求或报价样本",
-      "asset": "关键词清单、案例库、验证记录、交付模板",
-      "source_tier": "market",
-      "source_type": "rss",
-      "review_note": "规则复核：证据链基本成立，可进入看板。",
-      "date": "2026-12-18",
-      "updated_at": "2026-12-18T14:45:58+08:00",
-      "scores": {
-        "total": 5.87,
-        "demand": 8,
-        "paid": 8,
-        "low_cost": 7,
-        "asset": 3,
-        "crowding": 2,
-        "risk": 0
-      },
-      "verdict": "可试"
-    },
-    {
-      "id": "rss-https-flaremail-app",
-      "title": "Show HN: Flaremail (FMail) Is Gmail on Cloudflare",
-      "track": "AI 工具/服务",
-      "platform": "Hacker News",
-      "source_url": "https://flaremail.app/",
-      "summary": "Article URL: https://flaremail.app/ Comments URL: https://news.ycombinator.com/item?id=50946815 Points: 6 # Comments: 2",
-      "evidence": [
-        "Hacker News 出现相关公开信号",
-        "标题或摘要命中需求、付费、低成本验证或平台趋势关键词"
-      ],
-      "evidence_types": [
-        "paid",
-        "low_cost",
-        "social",
-        "market"
-      ],
-      "paid_signal": "待验证：查看评论、交易页、服务帖或同类报价，确认是否有真实付费",
-      "risk_note": "自动采集线索只代表早期信号，需防止把资讯热度误判为可做机会",
-      "first_test": "用关键词在小红书/闲鱼/知乎做二次验证，找 3 个真实需求或报价样本",
-      "asset": "关键词清单、案例库、验证记录、交付模板",
-      "source_tier": "market",
-      "source_type": "rss",
-      "review_note": "规则复核：证据链基本成立，可进入看板。",
-      "date": "2026-12-18",
-      "updated_at": "2026-12-18T14:45:58+08:00",
-      "scores": {
-        "total": 5.87,
-        "demand": 8,
-        "paid": 8,
-        "low_cost": 7,
-        "asset": 3,
-        "crowding": 2,
-        "risk": 0
-      },
-      "verdict": "可试"
-    },
-    {
-      "id": "rss-https-github-com-sikamikanikobg-patzer",
-      "title": "Show HN: Patzer – self-hosted Chess.com with an AI coach on your own Ollama",
-      "track": "AI 工具/服务",
-      "platform": "Hacker News",
-      "source_url": "https://github.com/SikamikanikoBG/patzer",
-      "summary": "Article URL: https://github.com/SikamikanikoBG/patzer Comments URL: https://news.ycombinator.com/item?id=50946799 Points: 1 # Comments: 0",
-      "evidence": [
-        "Hacker News 出现相关公开信号",
-        "标题或摘要命中需求、付费、低成本验证或平台趋势关键词"
-      ],
-      "evidence_types": [
-        "paid",
-        "low_cost",
-        "social",
-        "market"
-      ],
-      "paid_signal": "待验证：查看评论、交易页、服务帖或同类报价，确认是否有真实付费",
-      "risk_note": "自动采集线索只代表早期信号，需防止把资讯热度误判为可做机会",
-      "first_test": "用关键词在小红书/闲鱼/知乎做二次验证，找 3 个真实需求或报价样本",
-      "asset": "关键词清单、案例库、验证记录、交付模板",
-      "source_tier": "market",
-      "source_type": "rss",
-      "review_note": "规则复核：证据链基本成立，可进入看板。",
-      "date": "2026-12-18",
-      "updated_at": "2026-12-18T14:45:58+08:00",
-      "scores": {
-        "total": 5.87,
-        "demand": 8,
-        "paid": 8,
-        "low_cost": 7,
-        "asset": 3,
-        "crowding": 2,
-        "risk": 0
-      },
-      "verdict": "可试"
-    },
-    {
-      "id": "rss-https-free-tier-control-plane-production-up-railway-app",
-      "title": "Show HN: FusionAuth Experimental Agent Sandbox",
-      "track": "AI 工具/服务",
-      "platform": "Hacker News",
-      "source_url": "https://free-tier-control-plane-production.up.railway.app/",
-      "summary": "Article URL: https://free-tier-control-plane-production.up.railway.app/ Comments URL: https://news.ycombinator.com/item?id=50946743 Points: 4 # Comments: 0",
-      "evidence": [
-        "Hacker News 出现相关公开信号",
-        "标题或摘要命中需求、付费、低成本验证或平台趋势关键词"
-      ],
-      "evidence_types": [
-        "paid",
-        "low_cost",
-        "social",
-        "market"
-      ],
-      "paid_signal": "待验证：查看评论、交易页、服务帖或同类报价，确认是否有真实付费",
-      "risk_note": "自动采集线索只代表早期信号，需防止把资讯热度误判为可做机会",
-      "first_test": "用关键词在小红书/闲鱼/知乎做二次验证，找 3 个真实需求或报价样本",
-      "asset": "关键词清单、案例库、验证记录、交付模板",
-      "source_tier": "market",
-      "source_type": "rss",
-      "review_note": "规则复核：证据链基本成立，可进入看板。",
-      "date": "2026-12-18",
-      "updated_at": "2026-12-18T14:45:58+08:00",
-      "scores": {
-        "total": 5.87,
-        "demand": 8,
-        "paid": 8,
-        "low_cost": 7,
-        "asset": 3,
-        "crowding": 2,
-        "risk": 0
-      },
-      "verdict": "可试"
-    },
-    {
-      "id": "rss-https-www-woshipm-com-ai-6511107-html",
-      "title": "DeepSeek Harness会不会是下一代系统的底座?",
-      "track": "AI 工具/服务",
-      "platform": "人人都是产品经理",
-      "source_url": "https://www.woshipm.com/ai/6511107.html",
-      "summary": "一个给产品经理用的工作台插件，在 DSH 右侧栏里把记事、日历、周报和 AI 任务拆解串成闭环。它揭示的不仅是功能整合，更是系统形态的转变：用户不再跨软件搬运信息，而是在对话界面里把事从“说出来”推进到“做完”。本文从产品视角拆解这一闭环逻辑，探讨下一代系统底座的竞争关键。 前不久，我在 DSH 的右侧栏里改一个很小的插件：一个给产品经理用的工作台。当前已经有1.2k的下载量了，整个dsh的插件社区非常活跃。 主要功能有：记事、标签、截止日期、日历、周报、AI 拆分任务、微信和对话操作。但做完之后，比功能本身更值得",
-      "evidence": [
-        "人人都是产品经理 出现相关公开信号",
-        "标题或摘要命中需求、付费、低成本验证或平台趋势关键词"
-      ],
-      "evidence_types": [
-        "demand",
-        "low_cost",
-        "market"
-      ],
-      "paid_signal": "待验证：查看评论、交易页、服务帖或同类报价，确认是否有真实付费",
-      "risk_note": "自动采集线索只代表早期信号，需防止把资讯热度误判为可做机会",
-      "first_test": "用关键词在小红书/闲鱼/知乎做二次验证，找 3 个真实需求或报价样本",
-      "asset": "关键词清单、案例库、验证记录、交付模板",
-      "source_tier": "vertical",
-      "source_type": "rss",
-      "review_note": "规则复核：含高风险词，进入避坑或观察。",
-      "date": "2026-12-18",
-      "updated_at": "2026-12-18T14:45:54+08:00",
-      "scores": {
-        "total": 5.86,
-        "demand": 9,
-        "paid": 7,
-        "low_cost": 7,
-        "asset": 3,
-        "crowding": 2,
-        "risk": 2
-      },
-      "verdict": "高风险"
-    },
-    {
-      "id": "rss-https-www-woshipm-com-ai-6512352-html",
-      "title": "我找到了多Agent互相派活儿的完美方式，并开源这个Skill",
-      "track": "AI 工具/服务",
-      "platform": "人人都是产品经理",
-      "source_url": "https://www.woshipm.com/ai/6512352.html",
-      "summary": "同时开着Claude Code、Codex、Antigravity和DeepSeek Harness的人越来越多，各有脾气，单押一个反而低效。作者开源了一套多Agent派活方案：任务能直接派进桌面软件会话栏，过程可审计，还会自动维护交接台账。 先叠个甲，标题所说的“完美调度”，并非是针对所有人、所有场景的完美调度，而是说对于我和大多数Agent用户来说，相对比较好理解、够轻量、高灵活性的多Agent调度方式。 电脑上的 AI 工具越来越多，有国外的 Claude Code、Codex（ChatGPT）、Antigr",
-      "evidence": [
-        "人人都是产品经理 出现相关公开信号",
-        "标题或摘要命中需求、付费、低成本验证或平台趋势关键词"
-      ],
-      "evidence_types": [
-        "demand",
-        "low_cost"
-      ],
-      "paid_signal": "待验证：查看评论、交易页、服务帖或同类报价，确认是否有真实付费",
-      "risk_note": "自动采集线索只代表早期信号，需防止把资讯热度误判为可做机会",
-      "first_test": "用关键词在小红书/闲鱼/知乎做二次验证，找 3 个真实需求或报价样本",
-      "asset": "关键词清单、案例库、验证记录、交付模板",
-      "source_tier": "vertical",
-      "source_type": "rss",
-      "review_note": "规则复核：偏资讯，缺少需求/付费/低成本证据，降为观察。",
-      "date": "2026-12-18",
-      "updated_at": "2026-12-18T14:45:54+08:00",
-      "scores": {
-        "total": 5.6,
-        "demand": 8,
-        "paid": 7,
-        "low_cost": 7,
-        "asset": 3,
-        "crowding": 2,
-        "risk": 0
-      },
-      "verdict": "观察"
-    },
-    {
-      "id": "rss-https-www-woshipm-com-ai-6512365-html",
-      "title": "WorkBuddy新版发布，新增的9个贴心功能，好用到爆",
-      "track": "AI 工具/服务",
-      "platform": "人人都是产品经理",
-      "source_url": "https://www.woshipm.com/ai/6512365.html",
-      "summary": "WorkBuddy 5.13.1与5.13.2陆续推送：同手机号下的个人版与教育公益版终于能切账号，任务执行中可新建临时对话继承上下文，ima、乐享知识库归入资料库，远程控制上了防偷窥屏保，还能按内置或外部浏览器区分操作——九个更新一次盘点。 前几天陆续收到 WorkBuddy 5.13.1、5.13.2版本的推送。 这几天用下来，发现新增了好一些贴心的功能。 一个比一个赞。 接下来，盘点下。 1 切换账号上线 在 WorkBuddy 推出教育公益版后。 很多用户就有一个很强的诉求，是能在个人版 WorkBuddy",
-      "evidence": [
-        "人人都是产品经理 出现相关公开信号",
-        "标题或摘要命中需求、付费、低成本验证或平台趋势关键词"
-      ],
-      "evidence_types": [
-        "demand",
-        "low_cost"
-      ],
-      "paid_signal": "待验证：查看评论、交易页、服务帖或同类报价，确认是否有真实付费",
-      "risk_note": "自动采集线索只代表早期信号，需防止把资讯热度误判为可做机会",
-      "first_test": "用关键词在小红书/闲鱼/知乎做二次验证，找 3 个真实需求或报价样本",
-      "asset": "关键词清单、案例库、验证记录、交付模板",
-      "source_tier": "vertical",
-      "source_type": "rss",
-      "review_note": "规则复核：偏资讯，缺少需求/付费/低成本证据，降为观察。",
-      "date": "2026-12-18",
-      "updated_at": "2026-12-18T14:45:54+08:00",
-      "scores": {
-        "total": 5.6,
-        "demand": 8,
-        "paid": 7,
-        "low_cost": 7,
-        "asset": 3,
-        "crowding": 2,
-        "risk": 0
-      },
-      "verdict": "观察"
-    },
-    {
-      "id": "rss-https-www-producthunt-com-products-perfai-security-for-vibe-coded-apps",
-      "title": "Free AI pentest for Replit, Claude Code",
+      "id": "rss-https-www-producthunt-com-products-openqodex",
+      "title": "OpenQodex",
       "track": "AI 工具/服务",
       "platform": "Product Hunt",
-      "source_url": "https://www.producthunt.com/products/perfai-security-for-vibe-coded-apps",
-      "summary": "1-Prompt Security + Fixes for Replit (and other vibe tools) Discussion | Link",
+      "source_url": "https://www.producthunt.com/products/openqodex",
+      "summary": "Open source AI code review with your own AI subscription Discussion | Link",
       "evidence": [
         "Product Hunt 出现相关公开信号",
         "标题或摘要命中需求、付费、低成本验证或平台趋势关键词"
       ],
       "evidence_types": [
-        "low_cost"
+        "paid",
+        "low_cost",
+        "social",
+        "market"
       ],
       "paid_signal": "待验证：查看评论、交易页、服务帖或同类报价，确认是否有真实付费",
       "risk_note": "自动采集线索只代表早期信号，需防止把资讯热度误判为可做机会",
@@ -1279,11 +849,263 @@
       "asset": "关键词清单、案例库、验证记录、交付模板",
       "source_tier": "market",
       "source_type": "rss",
-      "review_note": "规则复核：偏资讯，缺少需求/付费/低成本证据，降为观察。",
-      "date": "2026-12-18",
-      "updated_at": "2026-12-18T14:45:56+08:00",
+      "review_note": "规则复核：证据链基本成立，可进入看板。",
+      "date": "2026-12-19",
+      "updated_at": "2026-12-19T14:29:23+08:00",
       "scores": {
-        "total": 5.21,
+        "total": 5.87,
+        "demand": 8,
+        "paid": 8,
+        "low_cost": 7,
+        "asset": 3,
+        "crowding": 2,
+        "risk": 0
+      },
+      "verdict": "可试"
+    },
+    {
+      "id": "rss-https-www-producthunt-com-products-meridian-16",
+      "title": "Inflow AI",
+      "track": "AI 工具/服务",
+      "platform": "Product Hunt",
+      "source_url": "https://www.producthunt.com/products/meridian-16",
+      "summary": "Bring AI to every text field for context aware output Discussion | Link",
+      "evidence": [
+        "Product Hunt 出现相关公开信号",
+        "标题或摘要命中需求、付费、低成本验证或平台趋势关键词"
+      ],
+      "evidence_types": [
+        "paid",
+        "low_cost",
+        "social",
+        "market"
+      ],
+      "paid_signal": "待验证：查看评论、交易页、服务帖或同类报价，确认是否有真实付费",
+      "risk_note": "自动采集线索只代表早期信号，需防止把资讯热度误判为可做机会",
+      "first_test": "从新产品里拆一个更窄的中文服务包，做 1 个落地页或服务帖验证咨询",
+      "asset": "关键词清单、案例库、验证记录、交付模板",
+      "source_tier": "market",
+      "source_type": "rss",
+      "review_note": "规则复核：证据链基本成立，可进入看板。",
+      "date": "2026-12-19",
+      "updated_at": "2026-12-19T14:29:23+08:00",
+      "scores": {
+        "total": 5.87,
+        "demand": 8,
+        "paid": 8,
+        "low_cost": 7,
+        "asset": 3,
+        "crowding": 2,
+        "risk": 0
+      },
+      "verdict": "可试"
+    },
+    {
+      "id": "rss-https-www-producthunt-com-products-rtrvr-ai",
+      "title": "Habit Spatial",
+      "track": "AI 工具/服务",
+      "platform": "Product Hunt",
+      "source_url": "https://www.producthunt.com/products/rtrvr-ai",
+      "summary": "RL environments that train AI on 3D CAD and real physics Discussion | Link",
+      "evidence": [
+        "Product Hunt 出现相关公开信号",
+        "标题或摘要命中需求、付费、低成本验证或平台趋势关键词"
+      ],
+      "evidence_types": [
+        "paid",
+        "low_cost",
+        "social",
+        "market"
+      ],
+      "paid_signal": "待验证：查看评论、交易页、服务帖或同类报价，确认是否有真实付费",
+      "risk_note": "自动采集线索只代表早期信号，需防止把资讯热度误判为可做机会",
+      "first_test": "从新产品里拆一个更窄的中文服务包，做 1 个落地页或服务帖验证咨询",
+      "asset": "关键词清单、案例库、验证记录、交付模板",
+      "source_tier": "market",
+      "source_type": "rss",
+      "review_note": "规则复核：证据链基本成立，可进入看板。",
+      "date": "2026-12-19",
+      "updated_at": "2026-12-19T14:29:23+08:00",
+      "scores": {
+        "total": 5.87,
+        "demand": 8,
+        "paid": 8,
+        "low_cost": 7,
+        "asset": 3,
+        "crowding": 2,
+        "risk": 0
+      },
+      "verdict": "可试"
+    },
+    {
+      "id": "rss-https-git-exil-es-chaos-chaos-sn-mc-blackwell",
+      "title": "Show HN: Bare-metal Ring-0 Rust LLM engine on Nvidia or B70 (no Linux, no CUDA)",
+      "track": "AI 工具/服务",
+      "platform": "Hacker News",
+      "source_url": "https://git.exil.es/chaos/chaOS-sn-mc-blackwell",
+      "summary": "We built a bare-metal Rust Ring-0 unikernel (chaOS) that talks directly to Nvidia's Blackwell GB202 GPUs over VFIO PCIe passthrough without a Linux guest OS, Nvidia kernel module, or CUDA runtime. Made one for the Intel Arc Pro B70 too, btw.So you can, let's s",
+      "evidence": [
+        "Hacker News 出现相关公开信号",
+        "标题或摘要命中需求、付费、低成本验证或平台趋势关键词"
+      ],
+      "evidence_types": [
+        "paid",
+        "low_cost",
+        "social",
+        "market"
+      ],
+      "paid_signal": "待验证：查看评论、交易页、服务帖或同类报价，确认是否有真实付费",
+      "risk_note": "自动采集线索只代表早期信号，需防止把资讯热度误判为可做机会",
+      "first_test": "用关键词在小红书/闲鱼/知乎做二次验证，找 3 个真实需求或报价样本",
+      "asset": "关键词清单、案例库、验证记录、交付模板",
+      "source_tier": "market",
+      "source_type": "rss",
+      "review_note": "规则复核：证据链基本成立，可进入看板。",
+      "date": "2026-12-19",
+      "updated_at": "2026-12-19T14:29:24+08:00",
+      "scores": {
+        "total": 5.87,
+        "demand": 8,
+        "paid": 8,
+        "low_cost": 7,
+        "asset": 3,
+        "crowding": 2,
+        "risk": 0
+      },
+      "verdict": "可试"
+    },
+    {
+      "id": "rss-https-github-com-epoko77-ai-spec-hint",
+      "title": "Show HN: Spec-hint – ~160-token rule to calibrate Model Size x Reasoning Effort",
+      "track": "AI 工具/服务",
+      "platform": "Hacker News",
+      "source_url": "https://github.com/epoko77-ai/spec-hint",
+      "summary": "Article URL: https://github.com/epoko77-ai/spec-hint Comments URL: https://news.ycombinator.com/item?id=50961649 Points: 1 # Comments: 0",
+      "evidence": [
+        "Hacker News 出现相关公开信号",
+        "标题或摘要命中需求、付费、低成本验证或平台趋势关键词"
+      ],
+      "evidence_types": [
+        "paid",
+        "low_cost",
+        "social",
+        "market"
+      ],
+      "paid_signal": "待验证：查看评论、交易页、服务帖或同类报价，确认是否有真实付费",
+      "risk_note": "自动采集线索只代表早期信号，需防止把资讯热度误判为可做机会",
+      "first_test": "用关键词在小红书/闲鱼/知乎做二次验证，找 3 个真实需求或报价样本",
+      "asset": "关键词清单、案例库、验证记录、交付模板",
+      "source_tier": "market",
+      "source_type": "rss",
+      "review_note": "规则复核：证据链基本成立，可进入看板。",
+      "date": "2026-12-19",
+      "updated_at": "2026-12-19T14:29:24+08:00",
+      "scores": {
+        "total": 5.87,
+        "demand": 8,
+        "paid": 8,
+        "low_cost": 7,
+        "asset": 3,
+        "crowding": 2,
+        "risk": 0
+      },
+      "verdict": "可试"
+    },
+    {
+      "id": "rss-https-www-woshipm-com-ai-6513056-html",
+      "title": "我用2周做出来了一套可商用系统：（3）团队和AI一起做",
+      "track": "AI 工具/服务",
+      "platform": "人人都是产品经理",
+      "source_url": "https://www.woshipm.com/ai/6513056.html",
+      "summary": "团队里每个人都能直接让AI生成东西，难题变成怎么拼得起来：大家读同一份设计说明、按同一套编号说话，改动归表负责人落笔并留变更记录。从谁做什么、资料包怎么准备，到原型、代码、测试的验收，这套可商用系统如何分工？ 本文为系列文，共4篇，此为第3篇。 现在团队里的每个人都能直接让AI生成东西。 生成得快，就需要大家读同一份设计说明、按同一套编号说话。这一章讲清分工、资料包怎么准备，以及拿到原型、代码、测试之后怎么验收。 1、谁做什么 有了设计说明，AI能做的事很多：生成页面、写接口、写测试、整理文档。 要让这些产物拼得起",
+      "evidence": [
+        "人人都是产品经理 出现相关公开信号",
+        "标题或摘要命中需求、付费、低成本验证或平台趋势关键词"
+      ],
+      "evidence_types": [
+        "demand",
+        "low_cost"
+      ],
+      "paid_signal": "待验证：查看评论、交易页、服务帖或同类报价，确认是否有真实付费",
+      "risk_note": "自动采集线索只代表早期信号，需防止把资讯热度误判为可做机会",
+      "first_test": "用关键词在小红书/闲鱼/知乎做二次验证，找 3 个真实需求或报价样本",
+      "asset": "关键词清单、案例库、验证记录、交付模板",
+      "source_tier": "vertical",
+      "source_type": "rss",
+      "review_note": "规则复核：偏资讯，缺少需求/付费/低成本证据，降为观察。",
+      "date": "2026-12-19",
+      "updated_at": "2026-12-19T14:29:18+08:00",
+      "scores": {
+        "total": 5.83,
+        "demand": 8,
+        "paid": 7,
+        "low_cost": 8,
+        "asset": 3,
+        "crowding": 2,
+        "risk": 0
+      },
+      "verdict": "观察"
+    },
+    {
+      "id": "rss-https-www-woshipm-com-ai-6513054-html",
+      "title": "爆肝测完 Seedance 2.6，我有点意外….（LibTV实测，附 5 种神仙玩法）",
+      "track": "AI 工具/服务",
+      "platform": "人人都是产品经理",
+      "source_url": "https://www.woshipm.com/ai/6513054.html",
+      "summary": "12月连着三款视频模型在LibTV联合首发，压轴登场的是字节Seedance 2.6，发布会放了李连杰参与创意的AI功夫短片。作者实测了运镜、表演还原和多种玩法，看看这一代模型在哪些场景真的能用，哪些还只是发布会上的漂亮镜头。 这几天人累瘫了，昨天发了篇纯文，讲了讲 Force的感受，要说最期待的，肯定还是Seedance 2.6的发布！ 12月份，谁能想到是这个局面呢。。继MAGI-2、HappyWan、Kling 4.5Preview、PixVerse V7之后，字节也终于掏出了最新一代视频生成模型Seedan",
+      "evidence": [
+        "人人都是产品经理 出现相关公开信号",
+        "标题或摘要命中需求、付费、低成本验证或平台趋势关键词"
+      ],
+      "evidence_types": [
+        "low_cost",
+        "market"
+      ],
+      "paid_signal": "待验证：查看评论、交易页、服务帖或同类报价，确认是否有真实付费",
+      "risk_note": "自动采集线索只代表早期信号，需防止把资讯热度误判为可做机会",
+      "first_test": "用关键词在小红书/闲鱼/知乎做二次验证，找 3 个真实需求或报价样本",
+      "asset": "关键词清单、案例库、验证记录、交付模板",
+      "source_tier": "vertical",
+      "source_type": "rss",
+      "review_note": "规则复核：偏资讯，缺少需求/付费/低成本证据，降为观察。",
+      "date": "2026-12-19",
+      "updated_at": "2026-12-19T14:29:18+08:00",
+      "scores": {
+        "total": 4.89,
+        "demand": 7,
+        "paid": 7,
+        "low_cost": 7,
+        "asset": 3,
+        "crowding": 2,
+        "risk": 0
+      },
+      "verdict": "观察"
+    },
+    {
+      "id": "rss-https-www-woshipm-com-ai-6513079-html",
+      "title": "10大场景横测Seedance 2.6、2.5 和HappyWan， 我要被新模型的导演脑子淘汰了",
+      "track": "AI 工具/服务",
+      "platform": "人人都是产品经理",
+      "source_url": "https://www.woshipm.com/ai/6513079.html",
+      "summary": "去完火山引擎FORCE原动力大会，作者在LibTV开测Seedance 2.6：肝了10组高难度考题，把2.6、上一代2.5和HappyWan拉到一起，从建筑几何、物理规律到导演调度逐项横评。代码生成与视频模型各走到哪一步？ 最近刚去参加完火山引擎今年的FORCE原动力大会，会上正式发布了最新一代视频生成模型Seedance2.6。 结果今天大会才结束，转眼我就看到LibTV第一时间正式上线了Seedance2.6。 那我必然直接上号火速开测，一口气肝了10组不同方向的高难度考题、还专门挑出最见功底的4组把Seed",
+      "evidence": [
+        "人人都是产品经理 出现相关公开信号",
+        "标题或摘要命中需求、付费、低成本验证或平台趋势关键词"
+      ],
+      "evidence_types": [
+        "low_cost"
+      ],
+      "paid_signal": "待验证：查看评论、交易页、服务帖或同类报价，确认是否有真实付费",
+      "risk_note": "自动采集线索只代表早期信号，需防止把资讯热度误判为可做机会",
+      "first_test": "用关键词在小红书/闲鱼/知乎做二次验证，找 3 个真实需求或报价样本",
+      "asset": "关键词清单、案例库、验证记录、交付模板",
+      "source_tier": "vertical",
+      "source_type": "rss",
+      "review_note": "规则复核：偏资讯，缺少需求/付费/低成本证据，降为观察。",
+      "date": "2026-12-19",
+      "updated_at": "2026-12-19T14:29:18+08:00",
+      "scores": {
+        "total": 4.89,
         "demand": 7,
         "paid": 7,
         "low_cost": 7,
